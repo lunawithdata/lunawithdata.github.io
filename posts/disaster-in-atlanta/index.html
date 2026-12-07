@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Luna Acosta">
-<meta name="dcterms.date" content="2026-12-04">
+<meta name="dcterms.date" content="2026-12-06">
 
-<title>The Atlanta Incident of 2019 – The Quest For The Mundane</title>
+<title>The Atlanta Incident of 2019, a Mass Boredom event – The Quest For The Mundane</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -334,7 +334,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">The Atlanta Incident of 2019</h1>
+      <h1 class="title">The Atlanta Incident of 2019, a Mass Boredom event</h1>
                                 <div class="quarto-categories">
                 <div class="quarto-category">football</div>
                 <div class="quarto-category">super bowl</div>
@@ -356,7 +356,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">December 4, 2026</p>
+        <p class="date">December 6, 2026</p>
       </div>
     </div>
     
@@ -376,6 +376,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
+<p>Let me ask you a question. What do you consider “fun” football? Big plays? Lots of scoring? A playoff game with lots on the line? All of this sounds like a good time, right?&nbsp;</p>
+<p>Back in 2019, I wasn’t as much of a sports fan as I am now. Yet, my parents hosted a Super Bowl party and I couldn’t resist the free food. Most of my friends from school were also into sports. That night, I thought maybe I could watch this Super Bowl game, learn a few things other than “the Patriots are going to win because duh” and have a fun time.</p>
+<p>At the start of the fourth quarter, the score was 3-3. The food had been consumed, the partygoers started to leave, our living room was unusually quiet.&nbsp;</p>
+<p>I learned nothing, apart from knowing I just watched the most boring Super Bowl of all time.&nbsp;</p>
+<p>Now that I have more sports knowledge in 2026, I feel compelled to ask a few questions: What made it boring? Why did two of the best teams of that season fail us?&nbsp;</p>
+<p>Let’s start with their quarterbacks. There was a good story here. The GOAT himself, Tom Brady against 2017’s Most Improved Player, Jared Goff.&nbsp;</p>
+<p>Both of them had magical performances throughout the season. For Brady, it was his Week 17 blowout performance against the New York Jets. For Goff, it was his unimaginable Week 11 game against the Kansas City Chiefs, often regarded as the greatest Monday Night Football game of all time.&nbsp;</p>
+<p>So what gives?&nbsp;</p>
+<p>Perhaps we can explain their Super Bowl disaster using some numbers. Let’s use passer rating, a metric that measures the performance of quarterbacks which includes pass attempts, completions, passing yards, touchdown passes and interceptions.</p>
+<p>From here, we can graph each of their individual performances (without byes) and pick out some spots where both Brady and Goff went wrong.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -408,7 +418,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nflfastR)</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nflreadr)</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nflplotR)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nflplotR)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggbeeswarm)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">1234</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <div class="cell">
@@ -446,6 +458,166 @@ Removed 1 row containing missing values or values outside the scale range
 </div>
 </div>
 </div>
+<p>Apart from the tremendous failure that was Super Bowl 53, Brady and Goff had notable duds before the postseason.</p>
+<p>For Brady, it was his Week 16 game against the Bills. Well, I say his, but it was really the Patriots running back core that shined that day. Cordarelle Patterson, Sony Michel, even third-stringer Rex Burkhead got in on the action. Touchdown Tom, meanwhile, completed 13 of 24 passes, with two of them landing in the hands of the Bills defense.&nbsp;</p>
+<p>Not a great day for Brady, sure, but is it a sign that both of these quarterbacks truly had a bad day?</p>
+<p>Let’s look to the West Coast. In Week 14, the Rams were shut down in Soldier Field by the Bears, who turned in an incredible defensive performance.&nbsp;</p>
+<p>We’ll come back to defenses later.&nbsp;</p>
+<p>Goff completed 20 of his 44 passing attempts and, most importantly, doubled Brady’s interception total. This resulted in a passer rating eclipsed that day by Mitchell Trubisky (33.3) and none other than Rams punter Johnny Hekker (95.8), whose lone completion was a fake-punt-turned-pass to tight end Gerald Everett for seven yards.</p>
+<p>So perhaps we have reason to believe Goff and Brady had a night that could be explained by just… being bad. After all, their respective Super Bowl performances account for their lowest passer ratings of the 2018-19 season, which could indicate that this was an anomaly in their typical form.</p>
+<p>However, their offenses (particularly the Rams offense) were notable for lighting up the scoreboards. In fact, the Rams had the second highest points-per-game total (32.9), just behind the Kansas City Chiefs (35.8).&nbsp;</p>
+<p>If it wasn’t Goff or Brady that was gonna put points on the board, maybe each team had <em>someone</em> who could.&nbsp;</p>
+<p>The next graph shows every play in the 2018-19 season that gained 20+ yards, something I think most people would consider “exciting”.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>plays <span class="ot">&lt;-</span> <span class="fu">load_pbp</span>(<span class="dv">2018</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>NFLbigplays <span class="ot">&lt;-</span> plays <span class="sc">|&gt;</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(yards_gained <span class="sc">&gt;=</span> <span class="dv">20</span>)</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>NEbigplays <span class="ot">&lt;-</span> plays <span class="sc">|&gt;</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(yards_gained <span class="sc">&gt;=</span> <span class="dv">20</span>, posteam <span class="sc">==</span> <span class="st">"NE"</span>) </span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>LARbigplays <span class="ot">&lt;-</span> plays <span class="sc">|&gt;</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(yards_gained <span class="sc">&gt;=</span> <span class="dv">20</span>, posteam <span class="sc">==</span> <span class="st">"LA"</span>) </span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>NFLbigplays <span class="sc">|&gt;</span></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(posteam)) <span class="sc">|&gt;</span></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(posteam) <span class="sc">|&gt;</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">percentage =</span> <span class="fu">round</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n) <span class="sc">*</span> <span class="dv">100</span>, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(percentage))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>── nflverse play by play data ──────────────────────────────────────────────────</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>ℹ Data updated: 2026-11-28 13:10:10 CST</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 32 × 3
+   posteam     n percentage
+   &lt;chr&gt;   &lt;int&gt;      &lt;dbl&gt;
+ 1 KC        106        5  
+ 2 LA         92        4.3
+ 3 LAC        83        3.9
+ 4 NE         83        3.9
+ 5 CLE        78        3.7
+ 6 NO         79        3.7
+ 7 NYG        76        3.6
+ 8 SF         76        3.6
+ 9 TB         76        3.6
+10 IND        72        3.4
+# ℹ 22 more rows</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_quasirandom</span>(<span class="at">data =</span> NFLbigplays, <span class="fu">aes</span>(<span class="at">x =</span> play_type, <span class="at">y =</span> yards_gained), <span class="at">color=</span><span class="st">"grey"</span>, <span class="at">show.legend =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_quasirandom</span>(<span class="at">data =</span> NEbigplays, <span class="fu">aes</span>(<span class="at">x =</span> play_type, <span class="at">y =</span> yards_gained), <span class="at">color=</span><span class="st">"darkblue"</span>, <span class="at">show.legend =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_quasirandom</span>(<span class="at">data =</span> LARbigplays, <span class="fu">aes</span>(<span class="at">x =</span> play_type, <span class="at">y =</span> yards_gained), <span class="at">color=</span><span class="st">"gold"</span>, <span class="at">show.legend =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Type of Play"</span>, <span class="at">y =</span> <span class="st">"Yards Gained"</span>,</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>       <span class="at">title =</span> <span class="st">"Every offensive play in the 2018-19 season that gained 20+ yards"</span>,</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Rams, Patriots reliable in making big plays"</span>,</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="st">"Chart by Luna Acosta | Data from NFLReadR"</span>) <span class="sc">+</span> </span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_gray</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>In short, the Rams and the Patriots should know how to produce exciting football.&nbsp;</p>
+<p>Now if I told you both the Rams and Patriots accounted for 4.3% and 3.9% of all big plays completed in the 2018-19 season, it wouldn’t sound like much. However, the Rams are second in the league in that metric behind the Chiefs (5.0%) and the Patriots are just outside of a podium spot, behind the Chargers (also 3.9%.)</p>
+<p>Granted, they’re not at the very top of both the run and pass play piles, but any fantasy veteran could probably tell you about the joys of owning 2018 Todd Gurley. Patriots fans will always tell you about Brady and Gronk, but their 2018 squad also had notable stars like Sony Michel, Julian Edelman and Josh Gordon (someone who absolutely deserved a second chance in the NFL).</p>
+<p>So what do these two graphs tell us? Offensively, the game was a complete disappointment. However, one look at the final score already tells us that.&nbsp;</p>
+<p>What the graphs don’t tell us is the story from the other side of the ball. Points are good for excitement, right? What part of a football team has “stopping you from scoring points” as its job description?</p>
+<p>The defense.&nbsp;</p>
+<p>The Rams were graced with pre-return-from-retirement Aaron Donald, the Patriots had one of the best pass defenses in the league led by Stephon Gilmore, J.C. Jackson and Duron Harmon.</p>
+<p>This is bad for exciting football.</p>
+<p>It’s even worse for a Super Bowl that was marketed as a meeting between two of the best offensive minds in all of football, a match between Master Bill Belichick and Student Sean McVay.&nbsp;</p>
+<p>Just how much work did both defenses put in to make Super Bowl 53 boring? Let’s find out.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>sb53_drives <span class="ot">&lt;-</span> plays <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(game_id <span class="sc">==</span> <span class="st">"2018_21_NE_LA"</span>)</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>makingitboring <span class="ot">&lt;-</span> sb53_drives <span class="sc">|&gt;</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(posteam), play_type <span class="sc">!=</span> <span class="st">"kickoff"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(game_id, fixed_drive, posteam, defteam) <span class="sc">|&gt;</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">drive_result =</span> <span class="fu">last</span>(fixed_drive_result)) <span class="sc">|&gt;</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(drive_result)) <span class="sc">|&gt;</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">outcome =</span> <span class="fu">case_when</span>(</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>      drive_result <span class="sc">==</span> <span class="st">"Touchdown"</span> <span class="sc">~</span> <span class="st">"Touchdown allowed"</span>,</span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>      drive_result <span class="sc">==</span> <span class="st">"Field goal"</span> <span class="sc">~</span> <span class="st">"Field goal allowed"</span>,</span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">"Stop"</span></span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">outcome =</span> <span class="fu">factor</span>(outcome, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Touchdown allowed"</span>, <span class="st">"Field goal allowed"</span>, <span class="st">"Stop"</span>))</span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by game_id, fixed_drive, posteam, and
+  defteam.
+ℹ Output is grouped by game_id, fixed_drive, and posteam.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(game_id, fixed_drive, posteam, defteam))` for
+  per-operation grouping (`?dplyr::dplyr_by`) instead.</code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>makingitboring <span class="sc">|&gt;</span> <span class="fu">count</span>(defteam, outcome)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 5 × 3
+  defteam outcome                n
+  &lt;chr&gt;   &lt;fct&gt;              &lt;int&gt;
+1 LA      Touchdown allowed      1
+2 LA      Field goal allowed     2
+3 LA      Stop                  10
+4 NE      Field goal allowed     1
+5 NE      Stop                  11</code></pre>
+</div>
+</div>
+<p><br>
+</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_bar</span>(<span class="at">data =</span> makingitboring, <span class="fu">aes</span>(<span class="at">x =</span> defteam, <span class="at">fill =</span> outcome)) <span class="sc">+</span> </span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="st">"Outcomes"</span>,</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"red2"</span>, <span class="st">"orange1"</span>, <span class="st">"lightgreen"</span>),</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Touchdown allowed"</span>, <span class="st">"Field goal allowed"</span>, <span class="st">"Stop"</span>)</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"Drive count"</span>,</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>       <span class="at">title =</span> <span class="st">"How each defense ended drives in Super Bowl 53"</span>,</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Very, very quiet night in Mercedes-Benz Stadium"</span>,</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="st">"Chart by Luna Acosta | Data from NFLReadR"</span>) <span class="sc">+</span></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_gray</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Well done, Rams and Patriots. By showing just how great your defensive units are, you contributed to the most boring Super Bowl anyone has ever seen.&nbsp;</p>
+<p>As you may have imagined, both teams got a stop on nearly every drive of the Super Bowl. The only difference, of course, is the amount of scoring drives both teams allowed. New England was nearly spotless, while Los Angeles let too many slip through the cracks.</p>
+<p>If you were a defensive coordinator for either team that day, you likely gave yourself a pat on the back. Maybe a sad one, if you were on the Rams.&nbsp;</p>
+<p>If you were me, or my dad, or my mom, or anyone else watching that Super Bowl, you went home and got back into bed, because you knew you had school or work tomorrow and you certainly weren’t going to stay awake watching this anticlimactic, plodding display of talent.&nbsp;</p>
+<p>Was it a defensive masterclass? Of course! In the fourth quarter, Stephon Gilmore stopped a potential game-tying pass to Brandin Cooks just before intercepting another. The Rams held the Patriots, everyone’s favorite villain, to zero points in the first half. There’s so much for me, a sportsball person, to love and appreciate about this game on the defensive side of the ball.&nbsp;</p>
+<p>For that teen in me, the one that was sitting on the couch with nothing better to do? This was incredibly boring.</p>
+<p>The Maroon 5 halftime show didn’t help, either.</p>
+<p>(NOTE: Artificial intelligence was used in verifying code and spotting errors. It was NOT used to create any of the code shown here.)</p>
 
 
 
